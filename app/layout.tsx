@@ -19,7 +19,7 @@ export default function RootLayout({
         </header>
         {children}
         <footer>
-          <h1>Footer</h1>
+          <h1 className="bg-red-300">Footer</h1>
         </footer>
         </body>
     </html>
